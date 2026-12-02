@@ -120,13 +120,13 @@ git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 **2. Navigate to the project folder**
 
 ```bash
-cd Canteen-Meal-Plan-Token-Ledger
+cd Canteen_Management
 ```
 
 **3. Compile the program**
 
 ```bash
-g++ main.cpp -o canteen
+g++ Canteen_management.cpp -o Canteen_management
 ```
 
 **4. Run the application**
@@ -134,13 +134,13 @@ g++ main.cpp -o canteen
 On Linux / macOS:
 
 ```bash
-./canteen
+./Canteen_managment
 ```
 
 On Windows:
 
 ```bash
-canteen.exe
+./Canteen_management.exe
 ```
 
 ## 🖥️ Application Menu
