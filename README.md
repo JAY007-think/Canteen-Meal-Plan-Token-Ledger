@@ -44,11 +44,10 @@ Students can purchase a meal plan, take breakfast, lunch, or dinner tokens, and 
 ## 📂 Project Structure
 
 ```text
-Canteen-Meal-Plan-Token-Ledger/
+Canteen_Management/
 │
-├── main.cpp       # Main C++ source code
-├── tokens.txt     # Stores plans and meal transactions
-└── README.md      # Project documentation
+├── Canteen_management.cpp       # Main C++ source code
+└── README.md                    # Project documentation
 ```
 
 `tokens.txt` is created automatically when the first plan or meal transaction is saved.
@@ -111,7 +110,7 @@ For example, if Rahul starts with ₹500 and consumes breakfast, lunch, and dinn
 
 ### Installation
 
-**1. Clone the repository**
+**1. Fork and Clone the repository**
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
